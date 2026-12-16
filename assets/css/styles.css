@@ -642,3 +642,12 @@ p { margin: 0; }
   .footer__nav { flex-wrap: wrap; }
   .header__inner { gap: .5rem; }
 }
+
+/* Reduce expensive paint effects on smaller screens. */
+@media (max-width: 940px) {
+  .header { background: #090c09; backdrop-filter: none; }
+  .hero__glow { filter: none; }
+  .badge--soft { backdrop-filter: none; }
+  .marquee__track { animation: none; }
+  .reveal, .reveal.is-pending { opacity: 1; transform: none; transition: none; }
+}
