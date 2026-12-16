@@ -22,7 +22,8 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" id="font-styles" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" /></noscript>
 <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
@@ -87,7 +88,7 @@
 
       <div class="hero__art">
         <figure class="shot shot--back">
-          <img src="assets/img/camiseta-dupla-face-escudo.jpg" alt="Camiseta preta oversized Avengers Doomsday com o logo na frente e a arte do Doutor Destino nas costas" width="900" height="900" decoding="async" />
+          <img src="assets/img/camiseta-dupla-face-escudo.jpg" alt="Camiseta preta oversized Avengers Doomsday com o logo na frente e a arte do Doutor Destino nas costas" width="900" height="900" fetchpriority="high" />
         </figure>
         <figure class="shot shot--front">
           <img src="assets/img/camiseta-doom-mascara.jpg" alt="Camiseta preta oversized Doom Meio Rosto: costas com metade rosto e metade máscara do Doutor Destino e o logo Avengers Doomsday na frente" width="900" height="900" fetchpriority="high" />
