@@ -1,5 +1,9 @@
 "use strict";
 
+// Apply the preloaded font stylesheet without inline handlers (CSP-safe).
+const fontStyles = document.getElementById("font-styles");
+if (fontStyles) fontStyles.rel = "stylesheet";
+
 const filters = [...document.querySelectorAll("[data-filter]")];
 const cards = [...document.querySelectorAll(".card[data-cat]")];
 const empty = document.getElementById("empty");
