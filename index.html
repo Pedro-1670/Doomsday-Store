@@ -12,17 +12,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/styles.css" />
+<link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee__track">
-    <span>Compra 100% protegida na Shopee</span><span class="dot">◆</span>
+    <span>Proteção ao comprador da Shopee</span><span class="dot">◆</span>
     <span>Estampas frente e verso</span><span class="dot">◆</span>
     <span>Camisetas &amp; moletom</span><span class="dot">◆</span>
     <span>Frete calculado no anúncio oficial</span><span class="dot">◆</span>
-    <span>Compra 100% protegida na Shopee</span><span class="dot">◆</span>
+    <span>Proteção ao comprador da Shopee</span><span class="dot">◆</span>
     <span>Estampas frente e verso</span><span class="dot">◆</span>
     <span>Camisetas &amp; moletom</span><span class="dot">◆</span>
     <span>Frete calculado no anúncio oficial</span><span class="dot">◆</span>
@@ -47,12 +48,12 @@
   </div>
 </header>
 
-<main>
+<main id="conteudo">
 
   <section class="hero">
     <div class="hero__glow" aria-hidden="true"></div>
     <div class="wrap hero__grid">
-      <div class="hero__copy reveal">
+      <div class="hero__copy">
         <span class="eyebrow"><i></i> Coleção Avengers: Doomsday</span>
         <h1>
           VISTA O MULTIVERSO.<br />
@@ -73,9 +74,9 @@
         </ul>
       </div>
 
-      <div class="hero__art reveal">
+      <div class="hero__art">
         <figure class="shot shot--back">
-          <img src="assets/img/camiseta-dupla-face-escudo.jpg" alt="Camiseta preta oversized Avengers Doomsday com o logo na frente e a arte do Doutor Destino nas costas" width="900" height="900" fetchpriority="high" />
+          <img src="assets/img/camiseta-dupla-face-escudo.jpg" alt="Camiseta preta oversized Avengers Doomsday com o logo na frente e a arte do Doutor Destino nas costas" width="900" height="900" decoding="async" />
         </figure>
         <figure class="shot shot--front">
           <img src="assets/img/camiseta-doom-mascara.jpg" alt="Camiseta preta oversized Doom Meio Rosto: costas com metade rosto e metade máscara do Doutor Destino e o logo Avengers Doomsday na frente" width="900" height="900" fetchpriority="high" />
@@ -88,7 +89,7 @@
 
   <section class="trust">
     <div class="wrap trust__grid">
-      <div class="trust__item"><span class="trust__ico">🔒</span><div><strong>Compra protegida</strong><small>Pagamento e entrega garantidos pela Shopee</small></div></div>
+      <div class="trust__item"><span class="trust__ico">🔒</span><div><strong>Compra protegida</strong><small>Compra sujeita às regras de proteção da Shopee</small></div></div>
       <div class="trust__item"><span class="trust__ico">🚚</span><div><strong>Frete no anúncio</strong><small>Valor e prazo calculados pelo seu CEP</small></div></div>
       <div class="trust__item"><span class="trust__ico">⭐</span><div><strong>Notas reais</strong><small>Avaliações e vendas mostradas em cada card</small></div></div>
       <div class="trust__item"><span class="trust__ico">💬</span><div><strong>Tire dúvidas no chat</strong><small>Fale direto com a loja pelo app</small></div></div>
@@ -104,24 +105,24 @@
           <p class="muted">Cada card abre o anúncio oficial na Shopee, com tamanhos, cores e preço atualizado. Preços conferidos no anúncio.</p>
         </div>
         <div class="chips" role="group" aria-label="Filtrar produtos">
-          <button class="chip is-active" data-filter="todos" type="button">Todos</button>
-          <button class="chip" data-filter="camisetas" type="button">Camisetas</button>
-          <button class="chip" data-filter="moletom" type="button">Moletom</button>
-          <button class="chip" data-filter="oversized" type="button">Oversized</button>
-          <button class="chip" data-filter="dupla-face" type="button">Dupla face</button>
+          <button class="chip is-active" data-filter="todos" aria-pressed="true" type="button">Todos</button>
+          <button class="chip" data-filter="camisetas" aria-pressed="false" type="button">Camisetas</button>
+          <button class="chip" data-filter="moletom" aria-pressed="false" type="button">Moletom</button>
+          <button class="chip" data-filter="oversized" aria-pressed="false" type="button">Oversized</button>
+          <button class="chip" data-filter="dupla-face" aria-pressed="false" type="button">Dupla face</button>
         </div>
       </div>
 
       <div class="group" id="vestuario">
         <div class="group__head reveal">
           <h3>CAMISETAS &amp; MOLETOM</h3>
-          <span>10 peças</span>
+          <span id="product-count" role="status">10 peças</span>
         </div>
         <div class="grid">
 
           <article class="card reveal" data-cat="camisetas oversized">
             <div class="card__media">
-              <img src="assets/img/camiseta-doom-mascara.jpg" alt="Modelo de costas com camiseta oversized preta: metade rosto do Doutor Destino, metade máscara, em pintura verde" width="900" height="900" loading="lazy" />
+              <img src="assets/img/camiseta-doom-mascara.jpg" alt="Modelo de costas com camiseta oversized preta: metade rosto do Doutor Destino, metade máscara, em pintura verde" width="900" height="900" loading="lazy" decoding="async" />
               <span class="badge badge--acid">Novo</span>
               <span class="badge badge--soft">Frente e costas</span>
             </div>
@@ -234,7 +235,7 @@
             <div class="card__body">
               <div class="tags"><span>Algodão</span><span>Lançamento</span></div>
               <h3>Camisa Vingadores Doomsday — Logo no Peito</h3>
-              <p class="card__desc">Camiseta preta com o logo de Avengers: Doomsday estampado no peito. 100% algodão, do P ao GG, com opções de cor. A mais barata da seleção.</p>
+              <p class="card__desc">Camiseta preta com o logo de Avengers: Doomsday estampado no peito. 100% algodão, do P ao GG, com opções de cor.</p>
               <div class="card__meta"><b>★ 4,9</b><span>31 avaliações</span><span>92 vendidos</span></div>
               <div class="card__price">
                 <strong>R$ 34,78</strong>
@@ -435,6 +436,6 @@
   </div>
 </footer>
 
-<script src="assets/app.js" defer></script>
+<script src="assets/js/app.js" defer></script>
 </body>
 </html>
