@@ -29,7 +29,7 @@ document.querySelector("[data-reset]")?.addEventListener("click", () => {
   filters.find(button => button.dataset.filter === "todos")?.focus();
 });
 
-if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+if (window.matchMedia("(min-width: 941px)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
       if (entry.isIntersecting) {
@@ -40,11 +40,11 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && "Intersect
     }
   }, { threshold: 0, rootMargin: "0px 0px -20px 0px" });
 
-  for (const element of document.querySelectorAll(".reveal")) {
-    if (element.getBoundingClientRect().top >= window.innerHeight) {
-      observer.observe(element);
-      element.classList.add("is-pending");
-    }
+  const belowFold = [...document.querySelectorAll(".reveal")]
+    .filter(element => element.getBoundingClientRect().top >= window.innerHeight);
+  for (const element of belowFold) {
+    observer.observe(element);
+    element.classList.add("is-pending");
   }
 }
 
