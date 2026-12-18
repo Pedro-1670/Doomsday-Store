@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://doomsdaystore.vercel.app/sitemap.xml
